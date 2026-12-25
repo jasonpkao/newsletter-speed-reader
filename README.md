@@ -13,6 +13,17 @@ Twice a day, a self-hosted n8n workflow pulls new newsletters from my inboxes, s
 | Runs on | A small VPS: n8n in Docker, the API as a systemd service listening only on the Docker bridge |
 | Status | In daily use. A transient Gmail connection error caused one failed run; retries were added to the Gmail and Notion nodes. |
 
+
+## Repository scope and handoff
+
+This is the public portfolio and sanitized example repository. Operational records, credentials and real user data are maintained separately in private workspaces. This repository is not an automatically synchronized production mirror.
+
+- Start with this README for purpose, architecture, setup and limitations. Check the relevant Issue and open PR before editing.
+- Use Issues for specific goals, owners, acceptance criteria and next steps. A PR records the change, validation evidence, limitations and follow-up.
+- When refreshing public examples, record the source version and review date without publishing private repository names, addresses, records or credentials. Use synthetic examples.
+- Documentation, code review, deployment and live acceptance are separate milestones. Existing descriptions of live use are historical project reports, not a health check performed by this documentation update.
+- Scope review: 2026-12-25. This update changes documentation only; no application tests, deployment or live service validation were performed.
+
 ## Flow
 
 ```mermaid
